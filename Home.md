@@ -2,4 +2,4 @@
 
 構建自己的簡歷，重構自己的人生。
 
-[[Programming|GitHub]] 
+[[Programming|Programming]] 
